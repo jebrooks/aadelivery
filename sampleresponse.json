@@ -1,0 +1,2264 @@
+{
+  "result" : [ {
+    "id" : "695131370d89f714ecd335e8",
+    "orderNumber" : "34",
+    "createdOn" : "2025-12-28T13:31:33.149Z",
+    "modifiedOn" : "2025-12-28T13:31:35.101Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "asapronetti@gmail.com",
+    "customerId" : "695131357a962f01e7d68a27",
+    "billingAddress" : {
+      "firstName" : "Amy & Mike",
+      "lastName" : "Sapronetti",
+      "address1" : "2700 Clarendon Boulevard",
+      "address2" : "Apt E223",
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22201",
+      "phone" : "3308050617"
+    },
+    "shippingAddress" : {
+      "firstName" : "Amy & Mike",
+      "lastName" : "Sapronetti",
+      "address1" : "2700 Clarendon Boulevard",
+      "address2" : "Apt E223",
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22201",
+      "phone" : "3308050617"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6951305e8e4b7919212def1f",
+      "variantId" : "70bb9fef-a379-433f-b82d-dbba7cdf7147",
+      "sku" : "SQ8465880",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f86995e392857da7bf9cd",
+      "productName" : "Great American Graze",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "49.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-12-31"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "9:00 - 11:00 am (morning)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "Please call on arrival— we will come down to lobby. Thanks!"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/e0c5e61e-953e-4734-bf64-e7596949a577/great+american+graze_1.JPG?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    }, {
+      "id" : "69512f57c6a85e10d6dd612b",
+      "variantId" : "694ab30f-f6c9-4b3a-9f73-ff659a5cc4bf",
+      "sku" : "SQ0121275",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f842a3316725589199aa8",
+      "productName" : "Meadow & Mediterranean",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "49.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-12-31"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "9:00 - 11:00 am (morning)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "Entrance to apartment building is between Chip City and Soul Cycle (in tunnel). Please call on arrival— we can meet you in lobby. Thank you!"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/c65b9b8b-b8e7-48d0-8838-96793c8439e8/meadow+%26+mediterranean_2.JPG?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "98.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "5.88"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "108.88"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6945aea40d89f714ecd2300c",
+    "orderNumber" : "33",
+    "createdOn" : "2025-12-19T19:59:31.037Z",
+    "modifiedOn" : "2025-12-19T19:59:32.839Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "leslie@mahshie.net",
+    "customerId" : "68d6b02b1020ed68d788cfc0",
+    "billingAddress" : {
+      "firstName" : "LEslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "7032164621"
+    },
+    "shippingAddress" : {
+      "firstName" : "LEslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "7032164621"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6945ae597c1b44131df590c8",
+      "variantId" : "cd772cf8-e67b-4f6c-8a9f-79179417074b",
+      "sku" : "SQ4282677",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f9c2d6f6e084af57c66dd",
+      "productName" : "Build-Your-Own (M)",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "12/26/2025"
+      }, {
+        "label" : "Preferred Time",
+        "value" : "12:00:00 PM"
+      }, {
+        "label" : "Select Cheeses (up to 4)",
+        "value" : "Blue, Brie, Drunken Goat, Morbier"
+      }, {
+        "label" : "Select Meats (up to 2)",
+        "value" : "Chorizo, Prosciutto"
+      }, {
+        "label" : "Select Accompaniments (up to 6)",
+        "value" : "Fresh Vegetables, Fresh Baguette, Fresh Apples, Hummus (classic), Sesame Honey Cashews, Sweet & Spicy Pecans"
+      }, {
+        "label" : "I have read and agree to the All A Board VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All A Board VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "72.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "4.32"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "81.32"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6940cb8516fee518fd21c15a",
+    "orderNumber" : "32",
+    "createdOn" : "2025-12-16T03:01:22.616Z",
+    "modifiedOn" : "2025-12-16T03:01:25.212Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "insiya.nasrulla@gmail.com",
+    "customerId" : "6940cb827583011a1cf50cc7",
+    "billingAddress" : {
+      "firstName" : "Insiya",
+      "lastName" : "Nasrulla",
+      "address1" : "1926 Freedom Lane",
+      "address2" : null,
+      "city" : "Falls Church",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22043",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Insiya",
+      "lastName" : "Nasrulla",
+      "address1" : "1926 Freedom Ln",
+      "address2" : null,
+      "city" : "Falls Church",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22043",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6940cb2b36d35809eb43b29d",
+      "variantId" : "8b2f9bb7-0988-470b-836b-6e9f4d34f5f6",
+      "sku" : "SQ3053275",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "68bf0fcd91ca2a75c5ac82fe",
+      "productName" : "Quick Pick - Chef's Choice Charcuterie",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : [ {
+        "optionName" : "Size",
+        "value" : "M (serves 6) - $72"
+      } ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-12-17"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "11:00 am - 1:00 pm (midday)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "Leave at doorstep"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/8aecb26f-2558-4673-8ec7-b9ef740baf90/1_1+special+occassion+UPDATE+02.png?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    }, {
+      "id" : "6940cb45fd7e63469e8804e4",
+      "variantId" : "67ffc7bf-d934-46b3-bc1f-1a6acc91d4fe",
+      "sku" : "SQ5060922",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "68e537e8f159d66ab84c9a24",
+      "productName" : "Dessert Board (XS - XXXL)",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "36.00"
+      },
+      "variantOptions" : [ {
+        "optionName" : "Size",
+        "value" : "XS (serves 2): $36"
+      } ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-12-17"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "11:00 am - 1:00 pm (midday)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "Leave at doorstep"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/63666e49-68fe-4538-b4b1-a48441e591b5/dessert+board_2025_09_27.jpg?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Falls Church, VA (Zone 3) - $10",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "10.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "108.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "10.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "6.48"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "124.48"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6938e0c05df38a7138f807a6",
+    "orderNumber" : "31",
+    "createdOn" : "2025-12-10T02:53:51.102Z",
+    "modifiedOn" : "2025-12-10T02:53:52.772Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "leslie@mahshie.net",
+    "customerId" : "68d6b02b1020ed68d788cfc0",
+    "billingAddress" : {
+      "firstName" : "Leslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Leslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6938dfe250106f6e6beeb7af",
+      "variantId" : "694ab30f-f6c9-4b3a-9f73-ff659a5cc4bf",
+      "sku" : "SQ0121275",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f842a3316725589199aa8",
+      "productName" : "Meadow & Mediterranean",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "49.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-12-11"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "1:00 - 3:00 pm (early afternoon)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "You can leave on porch"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/c65b9b8b-b8e7-48d0-8838-96793c8439e8/meadow+%26+mediterranean_2.JPG?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "49.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "2.94"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "56.94"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "69304293e18e2e76e8ddbe80",
+    "orderNumber" : "30",
+    "createdOn" : "2025-12-03T14:00:49.421Z",
+    "modifiedOn" : "2025-12-03T14:00:51.115Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "hlbarker2@gmail.com",
+    "customerId" : "68efa0e1ec9ae55754044b7f",
+    "billingAddress" : {
+      "firstName" : "Hannah",
+      "lastName" : "Barker",
+      "address1" : "1720 14th St S",
+      "address2" : null,
+      "city" : "ARLINGTON",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22204",
+      "phone" : "4433263768"
+    },
+    "shippingAddress" : {
+      "firstName" : "Hannah",
+      "lastName" : "Barker",
+      "address1" : "1720 14th St S",
+      "address2" : null,
+      "city" : "ARLINGTON",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22204",
+      "phone" : "4433263768"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "693042043021f877ae12eec0",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "693042043021f877ae12eebf",
+      "productName" : "Custom board to serve 6 to celebrate Friendsgiving/White Elephant (fall or winter theme).  Board to include gourmet cheeses (Humboldt Fog & 3 others), meats, fruits, spreads, and other accompaniments.   To be delivered Sat, Dec 13 at location & time to be noted in online checkout.",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "72.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "4.32"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "81.32"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6926f245fc3b962c9fd0b174",
+    "orderNumber" : "29",
+    "createdOn" : "2025-11-26T12:27:47.385Z",
+    "modifiedOn" : "2025-11-26T12:27:49.415Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "kendra.lucking@gmail.com",
+    "customerId" : "691f7b9b582a8977558f33ec",
+    "billingAddress" : {
+      "firstName" : "Kendra",
+      "lastName" : "Lucking",
+      "address1" : "4602 15th Street North",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22207",
+      "phone" : "4159993212"
+    },
+    "shippingAddress" : {
+      "firstName" : "Kendra",
+      "lastName" : "Lucking",
+      "address1" : "4602 15th Street North",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22207",
+      "phone" : "4159993212"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6926f14515988570714b9827",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "6926f14515988570714b9826",
+      "productName" : "Custom Tour for 6 (4 adults, 2 kids) on Sat, 11-29-25, to 3 Loudoun wineries (Walsh Family Wine, Bozzo Family Vineyards & Endhardt Vineyards).  Pickup (10 AM) & Drop-off (4:15 PM) at your home.  Price incl. tour/transport + boxed lunch.   Note: Winery tasting fees not included & will be incremental.",
+      "quantity" : 6,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "130.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "SERVICE"
+    }, {
+      "id" : "6926f14515988570714b9829",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "6926f14515988570714b9828",
+      "productName" : "Custom Board for Winery Tour to serve 6, to include gourmet meats and cheeses (including soft cheeses, such as Brie, aged cheeses, Manchego, Humboldt Fog), fruits, spreads and accompaniments.",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "852.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "4.32"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "861.32"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "691a29d666816075c04da970",
+    "orderNumber" : "28",
+    "createdOn" : "2025-11-16T19:45:23.798Z",
+    "modifiedOn" : "2025-11-16T19:45:26.459Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "julidefore11@gmail.com",
+    "customerId" : "691a29d1f4ae85380ea92503",
+    "billingAddress" : {
+      "firstName" : "Juli",
+      "lastName" : "Hutton",
+      "address1" : "7605 Admiral Drive",
+      "address2" : null,
+      "city" : "Alexandria",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22308",
+      "phone" : "5713382082"
+    },
+    "shippingAddress" : {
+      "firstName" : "Juli",
+      "lastName" : "Hutton",
+      "address1" : "7605 Admiral Drive",
+      "address2" : null,
+      "city" : "Alexandria",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22308",
+      "phone" : "5713382082"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "691a28a45a12723d0061d904",
+      "variantId" : "98060b86-e617-47ad-8443-a1febc9465ee",
+      "sku" : "SQ7609750",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "68bf0fcd91ca2a75c5ac82fe",
+      "productName" : "Quick Pick - Chef's Choice Charcuterie",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "96.00"
+      },
+      "variantOptions" : [ {
+        "optionName" : "Size",
+        "value" : "L (serves 8) - $96"
+      } ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-11-26"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "9:00 - 11:00 am (morning)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/8aecb26f-2558-4673-8ec7-b9ef740baf90/1_1+special+occassion+UPDATE+02.png?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Alexandria, VA (Zone 2) - $15",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "15.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "96.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "15.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "5.76"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "116.76"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "691936d72fac52315b697225",
+    "orderNumber" : "27",
+    "createdOn" : "2025-11-16T02:28:37.704Z",
+    "modifiedOn" : "2025-11-16T02:28:39.709Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "joan@mcweiner.org",
+    "customerId" : "6918f85ff4ae85380ea6ff1a",
+    "billingAddress" : {
+      "firstName" : "Joan E",
+      "lastName" : "McLaughlin",
+      "address1" : "6306 12th Place North",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "David J",
+      "lastName" : "Weiner",
+      "address1" : "6306 12th Place North",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "691936a762ccd8662a091453",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "691936a762ccd8662a091452",
+      "productName" : "Custom Board to serve 6 to include cheeses (Brie, Aged Cheddar, Humboldt Fog, Manchego), Meats (Prosciutto, Sopressata Salami), Accompaniments (Cornichons, GF Crisps (nut-free, sesame free also), Fig Jam, Green Olive Tapenade (GF/nut free), Grapes.  To be delivered on Wed, Nov 26 by 7:00 PM",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "72.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "4.32"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "81.32"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "69178c382fac52315b690607",
+    "orderNumber" : "26",
+    "createdOn" : "2025-11-14T20:08:22.462Z",
+    "modifiedOn" : "2025-11-14T20:08:24.542Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "ldessel@musolinodessel.com",
+    "customerId" : "69169a5f522892653715c7e0",
+    "billingAddress" : {
+      "firstName" : "Lisa",
+      "lastName" : "Dessel",
+      "address1" : "2042 Hopewood Drive",
+      "address2" : null,
+      "city" : "Falls Church",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22043",
+      "phone" : "+12029054000"
+    },
+    "shippingAddress" : {
+      "firstName" : "Risa",
+      "lastName" : "Abraham",
+      "address1" : "3830 North Abingdon Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22207",
+      "phone" : "2029054000"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "69178b183b89200d83738405",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "69178b183b89200d83738404",
+      "productName" : "Custom Board to serve 15 -  a variation on the Dig in Board with Brie, Cheddar, and Aged Gouda, salami, pepperoni, dried fruit, olives and veggies.  Deliver to address to be provided at checkout on Wed, Nov 26 at 4PM..",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "180.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "180.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "10.80"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "195.80"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "691776372fac52315b68fd11",
+    "orderNumber" : "25",
+    "createdOn" : "2025-11-14T18:34:29.528Z",
+    "modifiedOn" : "2025-11-14T18:34:31.173Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "ppagano@cfawashington.org",
+    "customerId" : "69177633f7e52b5d6100c850",
+    "billingAddress" : {
+      "firstName" : "Bill",
+      "lastName" : "Scott",
+      "address1" : "2611 S. Clark St.",
+      "address2" : "Ste,. 600",
+      "city" : "ARLINGTON",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22202",
+      "phone" : "13019960941"
+    },
+    "shippingAddress" : {
+      "firstName" : "Paula",
+      "lastName" : "Pagano",
+      "address1" : "CFA Society Washington, DC / 2611 S. Clark St.",
+      "address2" : "Ste. 600",
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22202",
+      "phone" : "13019960941"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "69175bd73b89200d83731647",
+      "variantId" : "3ee474ee-dbec-4f9e-8e87-988ac67f909a",
+      "sku" : "SQ2950063",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f94b26f6e084af57c613c",
+      "productName" : "Plant-Powered Graze \uD83C\uDF3F",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "49.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-11-19"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "1:00 - 3:00 pm (early afternoon)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "6th floor"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    }, {
+      "id" : "6917718b5a12723d005e2ccf",
+      "variantId" : "70bb9fef-a379-433f-b82d-dbba7cdf7147",
+      "sku" : "SQ8465880",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f86995e392857da7bf9cd",
+      "productName" : "Great American Graze",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "49.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-11-19"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "1:00 - 3:00 pm (early afternoon)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "6th floor"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/e0c5e61e-953e-4734-bf64-e7596949a577/great+american+graze_1.JPG?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "98.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "5.88"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "108.88"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "691542e52fac52315b687940",
+    "orderNumber" : "24",
+    "createdOn" : "2025-11-13T02:30:59.940Z",
+    "modifiedOn" : "2025-11-13T02:31:01.895Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "clarebournigal@gmail.com",
+    "customerId" : "691542e3f7e52b5d61f3c5f0",
+    "billingAddress" : {
+      "firstName" : "Clare",
+      "lastName" : "Bournigal",
+      "address1" : "5908 16th Street North",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Clare",
+      "lastName" : "Bournigal",
+      "address1" : "5908 16th St N",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "691518f762ccd8662a036a74",
+      "variantId" : "bf364e1b-e54d-48e0-a58c-5f6eeeec34d8",
+      "sku" : "SQ9222883",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f9c7b331672558919abd7",
+      "productName" : "Build-Your-Own (L)",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "96.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "11/15/2025"
+      }, {
+        "label" : "Preferred Time",
+        "value" : "15:30:00 PM"
+      }, {
+        "label" : "Select Cheeses (up to 5)",
+        "value" : "Camembert, Cheddar, Aged, Gouda, Aged, Humboldt Fog, Manchego"
+      }, {
+        "label" : "Select Meats (up to 3)",
+        "value" : "Calabrese Salami, Chorizo, Prosciutto"
+      }, {
+        "label" : "Select Accompaniments (up to 7)",
+        "value" : "Cornichons / Pickles, Pita Bite Crackers, Crispy Sea Salt Crackers, Cranberry & Hazelnut Crisps, Dried Apricots, Fig Jam, Sesame Honey Cashews"
+      }, {
+        "label" : "I have read and agree to the All A Board VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All A Board VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "96.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "5.76"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "106.76"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "69129592ea4acc32c30cc5f3",
+    "orderNumber" : "23",
+    "createdOn" : "2025-11-11T01:46:56.115Z",
+    "modifiedOn" : "2025-11-11T01:46:58.135Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "2covet@gmail.com",
+    "customerId" : "68b9a280be2e7141d367ab1c",
+    "billingAddress" : {
+      "firstName" : "Autumn",
+      "lastName" : "Clayton",
+      "address1" : "5140 Wilson Boulevard",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Autumn",
+      "lastName" : "Clayton",
+      "address1" : "5140 Wilson Boulevard",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "691294936786c54b54a365ef",
+      "variantId" : "5a236f2f-9dda-40ce-a871-86401e60c9f6",
+      "sku" : "SQ3078330",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f90fb5e392857da7c00a4",
+      "productName" : "Bright & Bold",
+      "quantity" : 2,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "96.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-11-20"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "3:00 - 5:00 pm (late afternoon)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "For a party at Covet starting at 6:00"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/ad2d520c-d1bc-490f-9a8d-8eda53cf22f3/bright+%26+bold_1.JPG?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "192.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "11.52"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "208.52"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6910b1d941f33d300e40d7c4",
+    "orderNumber" : "22",
+    "createdOn" : "2025-11-09T15:23:03.593Z",
+    "modifiedOn" : "2025-11-09T15:23:05.716Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "leslie@mahshie.net",
+    "customerId" : "68d6b02b1020ed68d788cfc0",
+    "billingAddress" : {
+      "firstName" : "Leslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "17032164621"
+    },
+    "shippingAddress" : {
+      "firstName" : "Leslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "17032164621"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6910b140e1522c691c67b4b7",
+      "variantId" : "524243fe-5a93-4452-af45-549543e7e16c",
+      "sku" : "SQ1667234",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f997f7b96d70faf0e2711",
+      "productName" : "Charcu-Turkey \uD83E\uDD83",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "120.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-11-26"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "5:00 - 7:00 pm (evening)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : "flexible on timing"
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "120.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "7.20"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "132.20"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "690bfedddc876326dabc32f0",
+    "orderNumber" : "21",
+    "createdOn" : "2025-11-06T01:50:18.939Z",
+    "modifiedOn" : "2025-11-06T01:50:21.043Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "ccarloni@aol.com",
+    "customerId" : "68f03fd55fd55d44f5b61433",
+    "billingAddress" : {
+      "firstName" : "Carla",
+      "lastName" : "Carloni",
+      "address1" : "1420 N Illinois Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Carla",
+      "lastName" : "Carloni",
+      "address1" : "1420 N illinois St",
+      "address2" : null,
+      "city" : "Arlingtpn",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "690bfecefb8f3f041774e58e",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "690bfecefb8f3f041774e58d",
+      "productName" : "Custom Vegetarian board to serve 10 will feature a selection of fruits, veggies, cheeses, spreads, nuts, crackers, breads, etc.  No meats will be included.  To be delivered to home address on Wed, Nov 26 between 3-5 PM.",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "120.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    }, {
+      "id" : "690bfecefb8f3f041774e58c",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "690bfecefb8f3f041774e58b",
+      "productName" : "Thanksgiving-inspired Charcu-Turkey board to serve 10 will feature a customized selection of gourmet meats and cheeses, and accompaniments (fruits, olives, spreads, nuts, crackers, breads, etc.). To be delivered to home address on Wed, Nov 26 between 3-5 PM. .",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "120.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "240.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "14.40"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "259.40"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "690b6ad821c6854f15a66495",
+    "orderNumber" : "20",
+    "createdOn" : "2025-11-05T15:18:46.082Z",
+    "modifiedOn" : "2025-11-05T15:18:48.028Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "lgrotos@gmail.com",
+    "customerId" : "690b4bdf66b4420963b8c3f7",
+    "billingAddress" : {
+      "firstName" : "lorie",
+      "lastName" : "Grotos",
+      "address1" : "893 North Kentucky Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "1703776128"
+    },
+    "shippingAddress" : {
+      "firstName" : "lorie",
+      "lastName" : "Grotos",
+      "address1" : "893 North Kentucky Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "1703776128"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "690b6a2d69508f6c34b2de2c",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "690b6a2d69508f6c34b2de2b",
+      "productName" : "Custom Board to serve 8, to include a variety of meats, cheeses, fruits, bread & crackers, nuts, and a few sweets.  To be delivered as part of a winery tour on Thu, Nov 6 (pick up at your home at noon).",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "96.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "96.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "5.76"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "106.76"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6903649e51ea11691ee3d4c7",
+    "orderNumber" : "19",
+    "createdOn" : "2025-10-30T13:14:04.461Z",
+    "modifiedOn" : "2025-10-30T13:14:06.651Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "betsy@kylehousegroup.com",
+    "customerId" : "6902a33b7a2a4311a698a3c2",
+    "billingAddress" : {
+      "firstName" : "ELIZABETH",
+      "lastName" : "DELANEY",
+      "address1" : "3819 North Dittmar Road",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22207",
+      "phone" : "12024605310"
+    },
+    "shippingAddress" : {
+      "firstName" : "ELIZABETH",
+      "lastName" : "DELANEY",
+      "address1" : "3819 North Dittmar Road",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22207",
+      "phone" : "12024605310"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6903633ea3717e01d91bc5db",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "6903633ea3717e01d91bc5da",
+      "productName" : "Grazing board to serve 50 guests including an assortment of high quality, seasonal cheeses, meats, fresh & dried fruits, vegetables, nuts, spreads, breads and crackers.   Accommodate for a wide variety of ages/tastes.  Deliver to home in N. Arl (details at checkout) 3-3:30 PM on Sat, Dec 6, 2025.",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "575.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "575.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "34.50"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "614.50"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "6901163bffd19043ee69b609",
+    "orderNumber" : "18",
+    "createdOn" : "2025-10-28T19:15:05.767Z",
+    "modifiedOn" : "2025-10-28T19:15:07.727Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "apostolicoe@gmail.com",
+    "customerId" : "687fd297f7793c3575a4cbd6",
+    "billingAddress" : {
+      "firstName" : "Ellen",
+      "lastName" : "Apostolico",
+      "address1" : "7309 Venice St",
+      "address2" : null,
+      "city" : "Falls Church",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22043",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Ellen",
+      "lastName" : "Apostolico",
+      "address1" : "7309 Venice St",
+      "address2" : null,
+      "city" : "Falls Church",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22043",
+      "phone" : null
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6901161c1d7fb44b989f5383",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "6901161c1d7fb44b989f5382",
+      "productName" : "Custom Char-Boo-Terie Board, size M (serves 6), to include a variety of cheeses, including aged cheddar, blue and goat cheese, pepperoni, salami, nuts, seasonal fruits, and spreads, baguette, flatbread crisps, and more.   To be delivered to Venice St, Falls Church, between 4-5:30 PM on Fri, Oct 31.",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Fairfax, VA (Zone 4) - $20",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "20.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "72.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "20.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "4.32"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "96.32"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "690000d0973b5e0ca299b546",
+    "orderNumber" : "17",
+    "createdOn" : "2025-10-27T23:31:26.537Z",
+    "modifiedOn" : "2025-10-27T23:31:28.585Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "mdeliabrks@gmail.com",
+    "customerId" : "690000ce5832937ad9395101",
+    "billingAddress" : {
+      "firstName" : "Mary",
+      "lastName" : "Brooks",
+      "address1" : "1014 N Edison St",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "+573106282900"
+    },
+    "shippingAddress" : {
+      "firstName" : "Mary",
+      "lastName" : "Brooks",
+      "address1" : "1014 N Edison St",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "+573106282900"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "6900003a401a291d6cd00450",
+      "variantId" : "4c202446-d3f9-4cca-925d-ac6329356a2e",
+      "sku" : "SQ4833098",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f982d6f6e084af57c638d",
+      "productName" : "Char-Boo-Terie \uD83C\uDF83",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "120.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-10-31"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "3:00 - 5:00 pm (late afternoon)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "120.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "7.20"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "132.20"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "68fec5231070a01b982e3271",
+    "orderNumber" : "16",
+    "createdOn" : "2025-10-27T01:04:33.361Z",
+    "modifiedOn" : "2025-10-27T01:04:35.525Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "leslie@mahshie.net",
+    "customerId" : "68d6b02b1020ed68d788cfc0",
+    "billingAddress" : {
+      "firstName" : "Leslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "7032164621"
+    },
+    "shippingAddress" : {
+      "firstName" : "Leslie",
+      "lastName" : "Mahshie",
+      "address1" : "1917 North Jefferson Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "7032164621"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "68fec46f44c55d081ddcc891",
+      "variantId" : "be9fa667-9641-4f38-bf4f-b0ea229ffd4f",
+      "sku" : "SQ7940050",
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "688f8cbb331672558919a04d",
+      "productName" : "Holy Smoke",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "72.00"
+      },
+      "variantOptions" : [ ],
+      "customizations" : [ {
+        "label" : "Preferred Delivery Date",
+        "value" : "2025-10-31"
+      }, {
+        "label" : "Preferred Time Window",
+        "value" : "3:00 - 5:00 pm (late afternoon)"
+      }, {
+        "label" : "Delivery Notes / Gate Code",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Food Purchase & Consumption Waiver.",
+        "value" : ""
+      }, {
+        "label" : "I have read and agree to the All ABoard VA Cancellation Policy for charcuterie orders.",
+        "value" : ""
+      } ],
+      "imageUrl" : "https://images.squarespace-cdn.com/content/v1/67f98f516505ef3777f2de9a/d7a07f1d-9976-49f7-b434-c2dbb03d899a/holy+smoke_1.JPG?format=300w",
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "72.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "4.32"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "81.32"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "68eea7117ce6871f144d6e22",
+    "orderNumber" : "14",
+    "createdOn" : "2025-10-14T19:39:58.328Z",
+    "modifiedOn" : "2025-10-14T19:40:01.179Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "nharewoodbailey@deloitte.com",
+    "customerId" : "68eea70e7d9bc846f02a294d",
+    "billingAddress" : {
+      "firstName" : "Neisha Harewood",
+      "lastName" : "Bailey",
+      "address1" : "11307 Sherrington Court",
+      "address2" : null,
+      "city" : "Upper Marlboro",
+      "state" : "MD",
+      "countryCode" : "US",
+      "postalCode" : "20774",
+      "phone" : "571-530-8194"
+    },
+    "shippingAddress" : {
+      "firstName" : "Neisha Harewood",
+      "lastName" : "Bailey",
+      "address1" : "1919 North Lynn Street",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22209",
+      "phone" : "571-530-8194"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "68eea5973279461379dc392d",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "68eea5973279461379dc392c",
+      "productName" : "Two custom dessert boards, serving 15 people each (or equivalent on one very large graze board).  To be delivered and set up at The Winery at Bull Run, 15950 Lee Hwy, Centreville, VA 20120, on Thu, Oct 16, 2025 prior to the event (will be set up by 4:30 PM).",
+      "quantity" : 2,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "180.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    }, {
+      "id" : "68eea5973279461379dc392f",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "68eea5973279461379dc392e",
+      "productName" : "Two Plant-Based Perfection boards, serving 15 people each (or equivalent on one large graze board).  To be delivered and set up as noted above.",
+      "quantity" : 2,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "180.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "720.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "43.20"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "768.20"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  }, {
+    "id" : "68ed24f27dd03c4b0ba9e862",
+    "orderNumber" : "13",
+    "createdOn" : "2025-10-13T16:12:31.099Z",
+    "modifiedOn" : "2025-10-13T16:12:34.376Z",
+    "channel" : "web",
+    "testmode" : false,
+    "customerEmail" : "2covet@gmail.com",
+    "customerId" : "68b9a280be2e7141d367ab1c",
+    "billingAddress" : {
+      "firstName" : "Autumn",
+      "lastName" : "Clayton",
+      "address1" : "5140 Wilson Boulevard",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : ""
+    },
+    "shippingAddress" : {
+      "firstName" : "Autumn",
+      "lastName" : "Clayton",
+      "address1" : "5140 Wilson Boulevard",
+      "address2" : null,
+      "city" : "Arlington",
+      "state" : "VA",
+      "countryCode" : "US",
+      "postalCode" : "22205",
+      "phone" : "15714199747"
+    },
+    "fulfillmentStatus" : "PENDING",
+    "lineItems" : [ {
+      "id" : "68ed24b2da5e52302623cdf3",
+      "variantId" : null,
+      "sku" : null,
+      "weight" : 0.0,
+      "width" : 0.0,
+      "length" : 0.0,
+      "height" : 0.0,
+      "productId" : "68ed24b2da5e52302623cdf2",
+      "productName" : "Custom Oktoberfest-themed grazing board featuring pretzels, cheeses, meats, including mini sausages, pickles, mustards, etc and any other seasonal items that help to promote the theme.  Deliver to Covet gift shop on Wed, Oct 15 at 5:15 PM.",
+      "quantity" : 1,
+      "unitPricePaid" : {
+        "currency" : "USD",
+        "value" : "200.00"
+      },
+      "variantOptions" : null,
+      "customizations" : null,
+      "imageUrl" : null,
+      "lineItemType" : "PHYSICAL_PRODUCT"
+    } ],
+    "internalNotes" : [ ],
+    "shippingLines" : [ {
+      "method" : "Local Delivery - Arlington, VA (Zone 1) - $5",
+      "amount" : {
+        "currency" : "USD",
+        "value" : "5.00"
+      }
+    } ],
+    "discountLines" : [ ],
+    "formSubmission" : null,
+    "fulfillments" : [ ],
+    "subtotal" : {
+      "currency" : "USD",
+      "value" : "200.00"
+    },
+    "shippingTotal" : {
+      "currency" : "USD",
+      "value" : "5.00"
+    },
+    "discountTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "taxTotal" : {
+      "currency" : "USD",
+      "value" : "12.00"
+    },
+    "refundedTotal" : {
+      "currency" : "USD",
+      "value" : "0.00"
+    },
+    "grandTotal" : {
+      "currency" : "USD",
+      "value" : "217.00"
+    },
+    "channelName" : "Squarespace",
+    "externalOrderReference" : null,
+    "fulfilledOn" : null,
+    "priceTaxInterpretation" : "EXCLUSIVE"
+  } ],
+  "pagination" : {
+    "nextPageUrl" : null,
+    "nextPageCursor" : null,
+    "hasNextPage" : false
+  }
+}

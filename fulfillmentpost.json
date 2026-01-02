@@ -1,0 +1,18 @@
+curl "https://api.squarespace.com/1.0/commerce/orders/<orderid>/fulfillments" \
+  -i \
+  -H "Authorization: Bearer YOUR_API_KEY_OR_OAUTH_TOKEN" \
+  -H "User-Agent: aadelivery" \
+  -H "Content-Type: application/json" \
+  -X POST \
+  -d '{'\
+    '"shouldSendNotification": true,'\
+    '"shipments": [' \
+       {'\
+        '"shipDate": "2017-01-29T22:19:26.980Z",' \
+        '"carrierName": "AllAboard VA",' \
+        '"service": "Same-Day Delivery",' \
+        '"trackingNumber": "<orderid>",' \
+        '"trackingUrl": "https://all-aboard-status.vercel.app/track/<orderid>"' \
+      '}' \
+    ']' \
+  '}'
