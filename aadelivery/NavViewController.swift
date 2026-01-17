@@ -24,11 +24,12 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
   private var didStartNavigation = false
   private var arrivalTask: Task<Void, Never>?
   private let statusWriter = S3StatusWriter()
-  private let statusUpdateInterval: TimeInterval = 10
+  private let statusUpdateInterval: TimeInterval = 5
   private var lastUploadLabel: UILabel?
   private var startSMSSent = false
   private var arrivalSMSSent = false
   private var pendingStartSMSSend = false
+  private let suppressTransactionalActions: Bool
   private var lastETASource: ETASource?
   private var lastETAUpdatedAt: Date?
   private var lastRouteRefreshAt: Date?
@@ -42,11 +43,12 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
   // You can publish this to the rest of your app (NotificationCenter/Combine/delegate/etc.)
   private(set) var lastETA: Date?
     
-  init(customerItem: CustomerItem) {
+  init(customerItem: CustomerItem, suppressTransactionalActions: Bool = false) {
     self.customerItem = customerItem
     if NavViewController.isValidCoordinate(customerItem.coordinate) {
       self.destinationCoordinate = customerItem.coordinate
     }
+    self.suppressTransactionalActions = suppressTransactionalActions
     super.init(nibName: nil, bundle: nil)
   }
  
@@ -118,6 +120,17 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
     }
   }
 
+  override func viewDidAppear(_ animated: Bool) {
+    super.viewDidAppear(animated)
+    if mapView.alpha < 1 {
+      mapView.alpha = 1
+      print("NavViewController forcing mapView alpha to 1 on appear")
+    }
+    if mapView.isNavigationEnabled {
+      startNavigationFromCustomerItem()
+    }
+  }
+
   deinit {
     NotificationCenter.default.removeObserver(self, name: .locationUpdated, object: nil)
   }
@@ -127,15 +140,12 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
     updateMapForInitialLocation(loc)
   }
 
-  override func viewDidAppear(_ animated: Bool) {
-    super.viewDidAppear(animated)
-    if mapView.isNavigationEnabled {
-      startNavigationFromCustomerItem()
-    }
-  }
-
   @objc private func startNavigation() {
     startNavigationFromCustomerItem()
+  }
+
+  func requestStartSMS() {
+    sendStartSMSIfNeeded()
   }
 
   // MARK: - Live ETA / progress
@@ -182,11 +192,6 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
             didStartNavigation = false
             return
           }
-          #if targetEnvironment(simulator)
-          if let simulator = mapView.locationSimulator {
-            simulator.simulateLocation(at: startCoordinate)
-          }
-          #endif
 
           let coordinate: CLLocationCoordinate2D
           if NavViewController.isValidCoordinate(customerItem.coordinate) {
@@ -221,18 +226,6 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
 
     private func startNavigationToCoordinate(to coordinate: CLLocationCoordinate2D) {
       setRoute(to: coordinate, attempt: 1)
-    }
-
-    private func simulateArrivalForTesting(to coordinate: CLLocationCoordinate2D) {
-      guard let simulator = mapView.locationSimulator else { return }
-      arrivalTask?.cancel()
-
-      arrivalTask = Task { [weak self] in
-        guard let self else { return }
-        simulator.simulateLocation(at: coordinate)
-        try? await Task.sleep(nanoseconds: 2_000_000_000)
-        self.showDeliveryNotesAlert()
-      }
     }
 
     private func showDeliveryNotesAlert() {
@@ -280,9 +273,25 @@ final class NavViewController: UIViewController, CLLocationManagerDelegate,
       }
     }
 
-    func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
-      print("❌ CoreLocation failed:", error)
+  func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+      let nsError = error as NSError
+      print("❌ CoreLocation failed: \(nsError.domain) code=\(nsError.code) \(nsError.localizedDescription)")
     }
+
+  func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+    let status = manager.authorizationStatus
+    print("CoreLocation authorization changed: \(status.rawValue)")
+    if status == .authorizedAlways || status == .authorizedWhenInUse {
+      manager.startUpdatingLocation()
+    }
+  }
+
+  func locationManager(_ manager: CLLocationManager, didChangeAuthorization status: CLAuthorizationStatus) {
+    print("CoreLocation authorization changed (legacy): \(status.rawValue)")
+    if status == .authorizedAlways || status == .authorizedWhenInUse {
+      manager.startUpdatingLocation()
+    }
+  }
 
     func resolveAddress(_ address: String) async throws -> CLLocationCoordinate2D {
       let request = MKLocalSearch.Request()
@@ -336,19 +345,9 @@ private extension NavViewController {
       self.destinationCoordinate = coordinate
       self.pendingStartSMSSend = true
       self.uploadStatusIfNeeded(force: true)
-      Task { @MainActor [weak self] in
-        guard let self else { return }
-        if let listVC = self.navigationController?.viewControllers.first as? DeliveryListViewController {
-          await listVC.createFulfillment(for: self.customerItem.id)
-        }
-      }
       self.mapView.cameraMode = .following
       self.mapView.followingPerspective = .topDownHeadingUp
-      #if targetEnvironment(simulator)
-      self.simulateArrivalForTesting(to: coordinate)
-      #else
       self.mapView.navigator?.isGuidanceActive = false
-      #endif
     }
   }
 
@@ -503,7 +502,9 @@ private extension NavViewController {
        now.timeIntervalSince(lastUpdate) < 15 {
       return
     }
-    let speed = max(location.speed, 1)
+    let measuredSpeed = max(location.speed, 0)
+    let assumedSpeed: CLLocationSpeed = 13.4
+    let speed = measuredSpeed >= 5 ? measuredSpeed : assumedSpeed
     let destination = CLLocation(latitude: destinationCoordinate.latitude,
                                  longitude: destinationCoordinate.longitude)
     let distance = location.distance(from: destination)
@@ -554,6 +555,7 @@ private extension NavViewController {
     let destination = CLLocation(latitude: destinationCoordinate.latitude,
                                  longitude: destinationCoordinate.longitude)
     if location.distance(from: destination) <= arrivalDistance {
+        print("arrived.  destination: \(destinationCoordinate) curr location: \(location)")
       showDeliveryNotesAlert()
     }
   }
@@ -561,27 +563,39 @@ private extension NavViewController {
 
 private extension NavViewController {
   func sendStartSMSIfNeeded() {
+    guard !suppressTransactionalActions else { return }
     guard !startSMSSent else { return }
-    let phone = "7034030897"
+    guard lastETASource == .navigation else {
+      pendingStartSMSSend = true
+      return
+    }
     let etaText = formattedETA()
     let address = customerItem.fullAddress.trimmingCharacters(in: .whitespacesAndNewlines)
     let addressText = address.isEmpty ? "your address" : address
     let trackingUrl = "https://all-aboard-status.vercel.app/track/\(customerItem.id)"
     let body = "Your delicious Charcuterie is in transit!  All Aboard VA should arrive at \(addressText) around \(etaText).  You can track the delivery here: \(trackingUrl)"
+    guard let phone = customerItem.customerPhone, !phone.isEmpty else {
+      return
+    }
+    print("sending sms for delivery start.  url: \(trackingUrl)")
     presentSMSComposer(to: phone, body: body)
     startSMSSent = true
   }
 
   func sendArrivalSMSIfNeeded() {
+    guard !suppressTransactionalActions else { return }
     guard !arrivalSMSSent else { return }
-    let phone = "7034030897"
     let notes = customerItem.deliveryInstructions.trimmingCharacters(in: .whitespacesAndNewlines)
     let body: String
     if notes.isEmpty {
       body = "All Aboard VA has arrived with your Charcuterie!"
     } else {
-      body = "All Aboard VA has arrived with your Charcuterie!  The driver will follow \(notes)."
+      body = "All Aboard VA has arrived with your Charcuterie!  The driver will follow the special instructions you gave us: \(notes)."
     }
+    guard let phone = customerItem.customerPhone, !phone.isEmpty else {
+      return
+    }
+    print("sending SMS to \(phone)")
     presentSMSComposer(to: phone, body: body)
     arrivalSMSSent = true
   }
@@ -597,7 +611,7 @@ private extension NavViewController {
 
   func presentSMSComposer(to phone: String, body: String) {
     guard MFMessageComposeViewController.canSendText() else {
-      print("SMS not available on this device.")
+      showSMSUnavailableAlert(body: body)
       return
     }
     let presentBlock = { [weak self] in
@@ -607,6 +621,23 @@ private extension NavViewController {
       composer.recipients = [phone]
       composer.body = body
       self.present(composer, animated: true)
+    }
+    if Thread.isMainThread {
+      presentBlock()
+    } else {
+      DispatchQueue.main.async(execute: presentBlock)
+    }
+  }
+
+  func showSMSUnavailableAlert(body: String) {
+    let message = "SMS is not available on this device or simulator.\n\nMessage:\n\(body)"
+    let presentBlock = { [weak self] in
+      guard let self else { return }
+      let alert = UIAlertController(title: "SMS Unavailable",
+                                    message: message,
+                                    preferredStyle: .alert)
+      alert.addAction(UIAlertAction(title: "OK", style: .default))
+      self.present(alert, animated: true)
     }
     if Thread.isMainThread {
       presentBlock()

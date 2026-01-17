@@ -16,7 +16,19 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         guard let windowScene = (scene as? UIWindowScene) else { return }
 
         let window = UIWindow(windowScene: windowScene)
-        window.rootViewController = DeliveryListViewController()   // <-- your map/nav controller
+        let rootController = DeliveryListViewController()
+        let navController = RootNavigationController(rootViewController: rootController)
+        navController.navigationBar.prefersLargeTitles = false
+        navController.navigationBar.isTranslucent = false
+        let appearance = UINavigationBarAppearance()
+        appearance.configureWithOpaqueBackground()
+        appearance.backgroundColor = .black
+        appearance.titleTextAttributes = [.foregroundColor: UIColor.white]
+        navController.navigationBar.standardAppearance = appearance
+        navController.navigationBar.scrollEdgeAppearance = appearance
+        navController.navigationBar.compactAppearance = appearance
+        navController.modalPresentationCapturesStatusBarAppearance = true
+        window.rootViewController = navController
         self.window = window
         window.makeKeyAndVisible()
     }
@@ -51,4 +63,3 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
 
 }
-

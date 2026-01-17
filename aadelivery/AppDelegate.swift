@@ -9,11 +9,12 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
 
-    GMSServices.provideAPIKey("AIzaSyAqBlf7W6YSfaV_kDDO_GfTZTlBVP6sBNU")
+    if let apiKey = SecretsStore.value(forKey: "GoogleMapsAPIKey") {
+      GMSServices.provideAPIKey(apiKey)
+    } else {
+      print("Missing Google Maps API key.")
+    }
 
-    // S3 upload config lives in Info.plist: S3BucketName, S3Region, S3PathPrefix,
-    // AWSAccessKeyId, AWSSecretAccessKey, and optional AWSSessionToken.
     return true
   }
 }
-

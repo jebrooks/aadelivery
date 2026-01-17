@@ -18,6 +18,7 @@ struct S3StatusWriter {
       let encoder = JSONEncoder()
       encoder.dateEncodingStrategy = .iso8601
       let data = try encoder.encode(payload)
+      print("writing to s3: \(payload)")
       try await putObject(config: config, objectKey: "\(config.pathPrefix)\(id).json", data: data)
       return true
     } catch {
@@ -141,13 +142,13 @@ struct S3Config {
   static func load() -> S3Config? {
     guard let bucket = readInfo("S3BucketName"),
           let region = readInfo("S3Region"),
-          let accessKeyId = readInfo("AWSAccessKeyId"),
-          let secretAccessKey = readInfo("AWSSecretAccessKey") else {
+          let accessKeyId = SecretsStore.value(forKey: "AWSAccessKeyId") ?? readInfo("AWSAccessKeyId"),
+          let secretAccessKey = SecretsStore.value(forKey: "AWSSecretAccessKey") ?? readInfo("AWSSecretAccessKey") else {
       return nil
     }
     let rawPrefix = readInfo("S3PathPrefix") ?? "deliveries/"
     let pathPrefix = rawPrefix.isEmpty || rawPrefix.hasSuffix("/") ? rawPrefix : "\(rawPrefix)/"
-    let token = readInfo("AWSSessionToken")
+    let token = SecretsStore.value(forKey: "AWSSessionToken") ?? readInfo("AWSSessionToken")
     return S3Config(bucket: bucket,
                     region: region,
                     pathPrefix: pathPrefix,
